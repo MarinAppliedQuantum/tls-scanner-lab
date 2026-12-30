@@ -1,0 +1,43 @@
+name: TLS group matrix
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'run.py'
+      - 'fixture.py'
+      - '.github/workflows/matrix.yml'
+permissions:
+  contents: read
+concurrency:
+  group: tls-lab
+  cancel-in-progress: false
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Validate command plan and record runner versions
+        run: |
+          python3 -B check.py
+          docker version
+          date -u
+      - name: Build and run the isolated TLS matrix
+        env:
+          DOCKER_BUILDKIT: '1'
+        run: python3 -Bu run.py
+      - name: Summarize evidence and validate outputs
+        if: always()
+        run: |
+          python3 -B report.py
+      - name: Retain raw evidence on success or failure
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: tls-matrix-${{ github.run_id }}-${{ github.run_attempt }}
+          path: lab-*/
+          retention-days: 30
+          if-no-files-found: error

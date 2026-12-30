@@ -1,0 +1,182 @@
+set,scanner,version,source_and_options,port,server,result,exit_code,raw_file
+main,sslscan,2.1.2,Ubuntu 24.04 package,9441,Classical only (control),no mention,,sslscan-2.1.2-9441.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9442,X25519MLKEM768 with X25519 and P-256,no mention,,sslscan-2.1.2-9442.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9443,No setting for key exchange,no mention,,sslscan-2.1.2-9443.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9444,Only X25519MLKEM768,TLS 1.3 'disabled',,sslscan-2.1.2-9444.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9445,SecP256r1MLKEM768 with P-256,no mention,,sslscan-2.1.2-9445.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9448,SecP384r1MLKEM1024 with P-384,no mention,,sslscan-2.1.2-9448.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9449,MLKEM1024 and MLKEM768 with X25519,no mention,,sslscan-2.1.2-9449.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9446,Only SecP384r1MLKEM1024,TLS 1.3 'disabled',,sslscan-2.1.2-9446.txt
+main,sslscan,2.1.2,Ubuntu 24.04 package,9447,Only MLKEM1024,TLS 1.3 'disabled',,sslscan-2.1.2-9447.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9441,Classical only (control),no mention,,sslscan-2.1.5-9441.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9442,X25519MLKEM768 with X25519 and P-256,no mention,,sslscan-2.1.5-9442.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9443,No setting for key exchange,no mention,,sslscan-2.1.5-9443.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9444,Only X25519MLKEM768,TLS 1.3 'disabled',,sslscan-2.1.5-9444.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9445,SecP256r1MLKEM768 with P-256,no mention,,sslscan-2.1.5-9445.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9448,SecP384r1MLKEM1024 with P-384,no mention,,sslscan-2.1.5-9448.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9449,MLKEM1024 and MLKEM768 with X25519,no mention,,sslscan-2.1.5-9449.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9446,Only SecP384r1MLKEM1024,TLS 1.3 'disabled',,sslscan-2.1.5-9446.txt
+main,sslscan,2.1.5,Ubuntu 26.04 package,9447,Only MLKEM1024,TLS 1.3 'disabled',,sslscan-2.1.5-9447.txt
+main,sslscan,2.2.3,"GitHub, built from source",9441,Classical only (control),no mention,,sslscan-2.2.3-9441.txt
+main,sslscan,2.2.3,"GitHub, built from source",9442,X25519MLKEM768 with X25519 and P-256,FOUND,,sslscan-2.2.3-9442.txt
+main,sslscan,2.2.3,"GitHub, built from source",9443,No setting for key exchange,FOUND,,sslscan-2.2.3-9443.txt
+main,sslscan,2.2.3,"GitHub, built from source",9444,Only X25519MLKEM768,FOUND,,sslscan-2.2.3-9444.txt
+main,sslscan,2.2.3,"GitHub, built from source",9445,SecP256r1MLKEM768 with P-256,FOUND,,sslscan-2.2.3-9445.txt
+main,sslscan,2.2.3,"GitHub, built from source",9448,SecP384r1MLKEM1024 with P-384,FOUND,,sslscan-2.2.3-9448.txt
+main,sslscan,2.2.3,"GitHub, built from source",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,sslscan-2.2.3-9449.txt
+main,sslscan,2.2.3,"GitHub, built from source",9446,Only SecP384r1MLKEM1024,TLS 1.3 'disabled',,sslscan-2.2.3-9446.txt
+main,sslscan,2.2.3,"GitHub, built from source",9447,Only MLKEM1024,TLS 1.3 'disabled',,sslscan-2.2.3-9447.txt
+main,sslscan,2.2.4,"GitHub, built from source",9441,Classical only (control),no mention,,sslscan-2.2.4-9441.txt
+main,sslscan,2.2.4,"GitHub, built from source",9442,X25519MLKEM768 with X25519 and P-256,FOUND,,sslscan-2.2.4-9442.txt
+main,sslscan,2.2.4,"GitHub, built from source",9443,No setting for key exchange,FOUND,,sslscan-2.2.4-9443.txt
+main,sslscan,2.2.4,"GitHub, built from source",9444,Only X25519MLKEM768,FOUND,,sslscan-2.2.4-9444.txt
+main,sslscan,2.2.4,"GitHub, built from source",9445,SecP256r1MLKEM768 with P-256,FOUND,,sslscan-2.2.4-9445.txt
+main,sslscan,2.2.4,"GitHub, built from source",9448,SecP384r1MLKEM1024 with P-384,FOUND,,sslscan-2.2.4-9448.txt
+main,sslscan,2.2.4,"GitHub, built from source",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,sslscan-2.2.4-9449.txt
+main,sslscan,2.2.4,"GitHub, built from source",9446,Only SecP384r1MLKEM1024,TLS 1.3 'disabled',,sslscan-2.2.4-9446.txt
+main,sslscan,2.2.4,"GitHub, built from source",9447,Only MLKEM1024,TLS 1.3 'disabled',,sslscan-2.2.4-9447.txt
+main,sslscan,2.2.5,"GitHub, built from source",9441,Classical only (control),no mention,,sslscan-2.2.5-9441.txt
+main,sslscan,2.2.5,"GitHub, built from source",9442,X25519MLKEM768 with X25519 and P-256,FOUND,,sslscan-2.2.5-9442.txt
+main,sslscan,2.2.5,"GitHub, built from source",9443,No setting for key exchange,FOUND,,sslscan-2.2.5-9443.txt
+main,sslscan,2.2.5,"GitHub, built from source",9444,Only X25519MLKEM768,FOUND,,sslscan-2.2.5-9444.txt
+main,sslscan,2.2.5,"GitHub, built from source",9445,SecP256r1MLKEM768 with P-256,FOUND,,sslscan-2.2.5-9445.txt
+main,sslscan,2.2.5,"GitHub, built from source",9448,SecP384r1MLKEM1024 with P-384,FOUND,,sslscan-2.2.5-9448.txt
+main,sslscan,2.2.5,"GitHub, built from source",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,sslscan-2.2.5-9449.txt
+main,sslscan,2.2.5,"GitHub, built from source",9446,Only SecP384r1MLKEM1024,FOUND,,sslscan-2.2.5-9446.txt
+main,sslscan,2.2.5,"GitHub, built from source",9447,Only MLKEM1024,FOUND,,sslscan-2.2.5-9447.txt
+main,SSLyze,6.3.1,PyPI,9441,Classical only (control),no mention,1,sslyze-6.3.1-9441.txt
+main,SSLyze,6.3.1,PyPI,9442,X25519MLKEM768 with X25519 and P-256,no mention,1,sslyze-6.3.1-9442.txt
+main,SSLyze,6.3.1,PyPI,9443,No setting for key exchange,no mention,1,sslyze-6.3.1-9443.txt
+main,SSLyze,6.3.1,PyPI,9444,Only X25519MLKEM768,gave up,0,sslyze-6.3.1-9444.txt
+main,SSLyze,6.3.1,PyPI,9445,SecP256r1MLKEM768 with P-256,no mention,1,sslyze-6.3.1-9445.txt
+main,SSLyze,6.3.1,PyPI,9448,SecP384r1MLKEM1024 with P-384,no mention,,sslyze-6.3.1-9448.txt
+main,SSLyze,6.3.1,PyPI,9449,MLKEM1024 and MLKEM768 with X25519,no mention,,sslyze-6.3.1-9449.txt
+main,SSLyze,6.3.1,PyPI,9446,Only SecP384r1MLKEM1024,gave up,0,sslyze-6.3.1-9446.txt
+main,SSLyze,6.3.1,PyPI,9447,Only MLKEM1024,gave up,0,sslyze-6.3.1-9447.txt
+main,SSLyze,7.0.0,PyPI,9441,Classical only (control),explicit no,1,sslyze-7.0.0-9441.txt
+main,SSLyze,7.0.0,PyPI,9442,X25519MLKEM768 with X25519 and P-256,FOUND,1,sslyze-7.0.0-9442.txt
+main,SSLyze,7.0.0,PyPI,9443,No setting for key exchange,FOUND,1,sslyze-7.0.0-9443.txt
+main,SSLyze,7.0.0,PyPI,9444,Only X25519MLKEM768,FOUND,1,sslyze-7.0.0-9444.txt
+main,SSLyze,7.0.0,PyPI,9445,SecP256r1MLKEM768 with P-256,FOUND,1,sslyze-7.0.0-9445.txt
+main,SSLyze,7.0.0,PyPI,9448,SecP384r1MLKEM1024 with P-384,FOUND,,sslyze-7.0.0-9448.txt
+main,SSLyze,7.0.0,PyPI,9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,sslyze-7.0.0-9449.txt
+main,SSLyze,7.0.0,PyPI,9446,Only SecP384r1MLKEM1024,gave up,0,sslyze-7.0.0-9446.txt
+main,SSLyze,7.0.0,PyPI,9447,Only MLKEM1024,gave up,0,sslyze-7.0.0-9447.txt
+main,SSLyze,7.0.1,PyPI,9441,Classical only (control),explicit no,1,sslyze-7.0.1-9441.txt
+main,SSLyze,7.0.1,PyPI,9442,X25519MLKEM768 with X25519 and P-256,FOUND,1,sslyze-7.0.1-9442.txt
+main,SSLyze,7.0.1,PyPI,9443,No setting for key exchange,FOUND,1,sslyze-7.0.1-9443.txt
+main,SSLyze,7.0.1,PyPI,9444,Only X25519MLKEM768,FOUND,1,sslyze-7.0.1-9444.txt
+main,SSLyze,7.0.1,PyPI,9445,SecP256r1MLKEM768 with P-256,FOUND,1,sslyze-7.0.1-9445.txt
+main,SSLyze,7.0.1,PyPI,9448,SecP384r1MLKEM1024 with P-384,FOUND,1,sslyze-7.0.1-9448.txt
+main,SSLyze,7.0.1,PyPI,9449,MLKEM1024 and MLKEM768 with X25519,FOUND,1,sslyze-7.0.1-9449.txt
+main,SSLyze,7.0.1,PyPI,9446,Only SecP384r1MLKEM1024,gave up,,sslyze-7.0.1-9446.txt
+main,SSLyze,7.0.1,PyPI,9447,Only MLKEM1024,gave up,,sslyze-7.0.1-9447.txt
+main,SSLyze,7.1.0,PyPI,9441,Classical only (control),explicit no,1,sslyze-7.1.0-9441.txt
+main,SSLyze,7.1.0,PyPI,9442,X25519MLKEM768 with X25519 and P-256,FOUND,1,sslyze-7.1.0-9442.txt
+main,SSLyze,7.1.0,PyPI,9443,No setting for key exchange,FOUND,1,sslyze-7.1.0-9443.txt
+main,SSLyze,7.1.0,PyPI,9444,Only X25519MLKEM768,FOUND,1,sslyze-7.1.0-9444.txt
+main,SSLyze,7.1.0,PyPI,9445,SecP256r1MLKEM768 with P-256,FOUND,1,sslyze-7.1.0-9445.txt
+main,SSLyze,7.1.0,PyPI,9448,SecP384r1MLKEM1024 with P-384,FOUND,,sslyze-7.1.0-9448.txt
+main,SSLyze,7.1.0,PyPI,9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,sslyze-7.1.0-9449.txt
+main,SSLyze,7.1.0,PyPI,9446,Only SecP384r1MLKEM1024,FOUND,1,sslyze-7.1.0-9446.txt
+main,SSLyze,7.1.0,PyPI,9447,Only MLKEM1024,FOUND,1,sslyze-7.1.0-9447.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9441,Classical only (control),no mention,0,testssl-3.2rc3-9441.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9442,X25519MLKEM768 with X25519 and P-256,no mention,0,testssl-3.2rc3-9442.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9443,No setting for key exchange,no mention,0,testssl-3.2rc3-9443.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9444,Only X25519MLKEM768,gave up,245,testssl-3.2rc3-9444.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9445,SecP256r1MLKEM768 with P-256,no mention,0,testssl-3.2rc3-9445.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9448,SecP384r1MLKEM1024 with P-384,no mention,0,testssl-3.2rc3-9448.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9449,MLKEM1024 and MLKEM768 with X25519,no mention,0,testssl-3.2rc3-9449.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9446,Only SecP384r1MLKEM1024,gave up,245,testssl-3.2rc3-9446.txt
+main,testssl.sh,3.2 rc3,Ubuntu 24.04 package,9447,Only MLKEM1024,gave up,245,testssl-3.2rc3-9447.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9441,Classical only (control),no mention,0,testssl-3.2.2-9441.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,testssl-3.2.2-9442.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9443,No setting for key exchange,FOUND,0,testssl-3.2.2-9443.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9444,Only X25519MLKEM768,FOUND,0,testssl-3.2.2-9444.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9445,SecP256r1MLKEM768 with P-256,FOUND,0,testssl-3.2.2-9445.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9448,SecP384r1MLKEM1024 with P-384,FOUND,,testssl-3.2.2-9448.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9449,MLKEM1024 and MLKEM768 with X25519,FOUND,,testssl-3.2.2-9449.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9446,Only SecP384r1MLKEM1024,gave up,245,testssl-3.2.2-9446.txt
+main,testssl.sh,3.2.2,Ubuntu 26.04 package,9447,Only MLKEM1024,gave up,245,testssl-3.2.2-9447.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9441,Classical only (control),explicit no,0,testssl-3.2.4-9441.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,testssl-3.2.4-9442.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9443,No setting for key exchange,FOUND,0,testssl-3.2.4-9443.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9444,Only X25519MLKEM768,FOUND,0,testssl-3.2.4-9444.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9445,SecP256r1MLKEM768 with P-256,FOUND,0,testssl-3.2.4-9445.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9448,SecP384r1MLKEM1024 with P-384,FOUND,0,testssl-3.2.4-9448.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9449,MLKEM1024 and MLKEM768 with X25519,FOUND,0,testssl-3.2.4-9449.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9446,Only SecP384r1MLKEM1024,gave up,245,testssl-3.2.4-9446.txt
+main,testssl.sh,3.2.4,Ubuntu 26.10 package,9447,Only MLKEM1024,gave up,245,testssl-3.2.4-9447.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9441,Classical only (control),explicit no,0,testssl-3.2.5-9441.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,testssl-3.2.5-9442.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9443,No setting for key exchange,FOUND,0,testssl-3.2.5-9443.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9444,Only X25519MLKEM768,FOUND,0,testssl-3.2.5-9444.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9445,SecP256r1MLKEM768 with P-256,FOUND,0,testssl-3.2.5-9445.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9448,SecP384r1MLKEM1024 with P-384,FOUND,0,testssl-3.2.5-9448.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9449,MLKEM1024 and MLKEM768 with X25519,gave up,245,testssl-3.2.5-9449.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9446,Only SecP384r1MLKEM1024,FOUND,0,testssl-3.2.5-9446.txt
+main,testssl.sh,3.2.5,"GitHub, own OpenSSL copy",9447,Only MLKEM1024,FOUND,0,testssl-3.2.5-9447.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9441,Classical only (control),named secp256r1,,nmap-7.94-9441.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9442,X25519MLKEM768 with X25519 and P-256,named secp256r1,,nmap-7.94-9442.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9443,No setting for key exchange,named secp256r1,,nmap-7.94-9443.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9444,Only X25519MLKEM768,no TLS output,,nmap-7.94-9444.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9445,SecP256r1MLKEM768 with P-256,named secp256r1,,nmap-7.94-9445.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9448,SecP384r1MLKEM1024 with P-384,named secp384r1,,nmap-7.94-9448.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9449,MLKEM1024 and MLKEM768 with X25519,named ecdh_x25519,,nmap-7.94-9449.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9446,Only SecP384r1MLKEM1024,no TLS output,,nmap-7.94-9446.txt
+main,Nmap,7.94,Ubuntu 24.04 package,9447,Only MLKEM1024,no TLS output,,nmap-7.94-9447.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9441,Classical only (control),named secp256r1,,nmap-7.98-9441.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9442,X25519MLKEM768 with X25519 and P-256,named secp256r1,,nmap-7.98-9442.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9443,No setting for key exchange,FOUND,,nmap-7.98-9443.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9444,Only X25519MLKEM768,FOUND,,nmap-7.98-9444.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9445,SecP256r1MLKEM768 with P-256,named secp256r1,,nmap-7.98-9445.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9448,SecP384r1MLKEM1024 with P-384,named secp384r1,,nmap-7.98-9448.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9449,MLKEM1024 and MLKEM768 with X25519,named ecdh_x25519,,nmap-7.98-9449.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9446,Only SecP384r1MLKEM1024,no TLS output,,nmap-7.98-9446.txt
+main,Nmap,7.98,Ubuntu 26.04 package,9447,Only MLKEM1024,no TLS output,,nmap-7.98-9447.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9441,Classical only (control),named secp256r1,,nmap-7.99-9441.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9442,X25519MLKEM768 with X25519 and P-256,named secp256r1,,nmap-7.99-9442.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9443,No setting for key exchange,FOUND,,nmap-7.99-9443.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9444,Only X25519MLKEM768,FOUND,,nmap-7.99-9444.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9445,SecP256r1MLKEM768 with P-256,named secp256r1,,nmap-7.99-9445.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9448,SecP384r1MLKEM1024 with P-384,named secp384r1,,nmap-7.99-9448.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9449,MLKEM1024 and MLKEM768 with X25519,named ecdh_x25519,,nmap-7.99-9449.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9446,Only SecP384r1MLKEM1024,no TLS output,,nmap-7.99-9446.txt
+main,Nmap,7.99,Ubuntu 26.10 package,9447,Only MLKEM1024,no TLS output,,nmap-7.99-9447.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9441,Classical only (control),explicit no,0,up-testssl-3.2.5-system-9441.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,up-testssl-3.2.5-system-9442.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9443,No setting for key exchange,FOUND,0,up-testssl-3.2.5-system-9443.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9444,Only X25519MLKEM768,FOUND,0,up-testssl-3.2.5-system-9444.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9445,SecP256r1MLKEM768 with P-256,FOUND,0,up-testssl-3.2.5-system-9445.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9448,SecP384r1MLKEM1024 with P-384,FOUND,0,up-testssl-3.2.5-system-9448.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,0,up-testssl-3.2.5-system-9449.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9446,Only SecP384r1MLKEM1024,gave up,245,up-testssl-3.2.5-system-9446.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings batch",9447,Only MLKEM1024,gave up,245,up-testssl-3.2.5-system-9447.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9441,Classical only (control),explicit no,0,up-testssl-3.2.5-own-warnoff-9441.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,up-testssl-3.2.5-own-warnoff-9442.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9443,No setting for key exchange,FOUND,0,up-testssl-3.2.5-own-warnoff-9443.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9444,Only X25519MLKEM768,FOUND,0,up-testssl-3.2.5-own-warnoff-9444.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9445,SecP256r1MLKEM768 with P-256,FOUND,0,up-testssl-3.2.5-own-warnoff-9445.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9448,SecP384r1MLKEM1024 with P-384,FOUND,0,up-testssl-3.2.5-own-warnoff-9448.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,1,up-testssl-3.2.5-own-warnoff-9449.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9446,Only SecP384r1MLKEM1024,FOUND,0,up-testssl-3.2.5-own-warnoff-9446.txt
+extra,testssl.sh,3.2.5,"GitHub, own OpenSSL copy, --warnings off",9447,Only MLKEM1024,FOUND,0,up-testssl-3.2.5-own-warnoff-9447.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9441,Classical only (control),explicit no,0,up-testssl-3.2.5-system-warnoff-9441.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9442,X25519MLKEM768 with X25519 and P-256,FOUND,0,up-testssl-3.2.5-system-warnoff-9442.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9443,No setting for key exchange,FOUND,0,up-testssl-3.2.5-system-warnoff-9443.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9444,Only X25519MLKEM768,FOUND,0,up-testssl-3.2.5-system-warnoff-9444.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9445,SecP256r1MLKEM768 with P-256,FOUND,0,up-testssl-3.2.5-system-warnoff-9445.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9448,SecP384r1MLKEM1024 with P-384,FOUND,0,up-testssl-3.2.5-system-warnoff-9448.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,0,up-testssl-3.2.5-system-warnoff-9449.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9446,Only SecP384r1MLKEM1024,FOUND,0,up-testssl-3.2.5-system-warnoff-9446.txt
+extra,testssl.sh,3.2.5,"GitHub, system OpenSSL 3.5.5, --warnings off",9447,Only MLKEM1024,FOUND,0,up-testssl-3.2.5-system-warnoff-9447.txt
+extra,testssl.sh,3.2.4,"GitHub, own OpenSSL copy, --warnings batch",9449,MLKEM1024 and MLKEM768 with X25519,gave up,245,up-testssl-3.2.4-own-9449.txt
+extra,testssl.sh,3.2.4,"GitHub, own OpenSSL copy, --warnings batch",9446,Only SecP384r1MLKEM1024,FOUND,0,up-testssl-3.2.4-own-9446.txt
+extra,testssl.sh,3.2.4,"GitHub, own OpenSSL copy, --warnings batch",9447,Only MLKEM1024,FOUND,0,up-testssl-3.2.4-own-9447.txt
+extra,testssl.sh,3.2.4,"GitHub, system OpenSSL 3.5.5, --warnings batch",9449,MLKEM1024 and MLKEM768 with X25519,FOUND,0,up-testssl-3.2.4-system-9449.txt
+extra,testssl.sh,3.2.4,"GitHub, system OpenSSL 3.5.5, --warnings batch",9446,Only SecP384r1MLKEM1024,gave up,245,up-testssl-3.2.4-system-9446.txt
+extra,testssl.sh,3.2.4,"GitHub, system OpenSSL 3.5.5, --warnings batch",9447,Only MLKEM1024,gave up,245,up-testssl-3.2.4-system-9447.txt
+extra,testssl.sh,3.2.2,"Ubuntu 26.04 package, --warnings off",9446,Only SecP384r1MLKEM1024,FOUND,0,pkg-testssl-3.2.2-warnoff-9446.txt
+extra,testssl.sh,3.2.2,"Ubuntu 26.04 package, --warnings off",9447,Only MLKEM1024,FOUND,0,pkg-testssl-3.2.2-warnoff-9447.txt
+extra,testssl.sh,3.2.4,"Ubuntu 26.10 package, --warnings off",9446,Only SecP384r1MLKEM1024,FOUND,0,pkg-testssl-3.2.4-warnoff-9446.txt
+extra,testssl.sh,3.2.4,"Ubuntu 26.10 package, --warnings off",9447,Only MLKEM1024,FOUND,0,pkg-testssl-3.2.4-warnoff-9447.txt
