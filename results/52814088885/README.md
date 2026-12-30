@@ -2,7 +2,7 @@
 
 **The second Linux run reproduced every scanner classification.** When classical P-384 was also available, nine of 16 builds reported SecP384r1MLKEM1024. When it was mandatory, three did. The same six builds changed their answers both times. SSLyze 7.0.0 and 7.0.1 and Ubuntu’s testssl.sh 3.2.2 and 3.2.4 stopped. Versions 2.2.3 and 2.2.4 of sslscan reported TLS 1.3 disabled. SSLyze 7.1.0, sslscan 2.2.5 and upstream testssl.sh 3.2.5 with automatic OpenSSL selection detected the hybrid on both.
 
-[Private GitHub Actions run](https://github.com/MarinAppliedQuantum/tls-scanner-lab/actions/runs/52814088885) · [Tested revision](https://github.com/MarinAppliedQuantum/tls-scanner-lab/commit/ff38dd475703472ebc74d221809bcff045a92264) · Ubuntu 24.04 runner · 12 min 53 s
+[GitHub Actions run](https://github.com/MarinAppliedQuantum/tls-scanner-lab/actions/runs/52814088885) · [Tested revision](https://github.com/MarinAppliedQuantum/tls-scanner-lab/commit/ff38dd475703472ebc74d221809bcff045a92264) · Ubuntu 24.04 runner · 12 min 53 s
 
 | Measurement | Count | Result |
 |---|---:|---|
