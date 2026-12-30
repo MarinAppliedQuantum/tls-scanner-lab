@@ -2,7 +2,7 @@
 
 Which versions of common TLS scanners find post-quantum key exchange?
 
-In this test by [Cryptosec.com](https://cryptosec.com/) (formerly Applied Quantum's PQC team), 16 versions of SSLyze, sslscan, testssl.sh and Nmap scanned nine web servers with known settings. Eight of the servers support ML-KEM, the NIST standard for post-quantum key exchange. Only SSLyze 7.1.0 and sslscan 2.2.5 found it on all eight. testssl.sh 3.2.5 found it on seven in an automated scan and on all eight with the option `--warnings off`.
+In this test by [Cryptosec.com](https://cryptosec.com/), the new home of Applied Quantum's PQC team, 16 versions of SSLyze, sslscan, testssl.sh and Nmap scanned nine web servers with known settings. Eight of the servers support ML-KEM, the NIST standard for post-quantum key exchange. Only SSLyze 7.1.0 and sslscan 2.2.5 found it on all eight. testssl.sh 3.2.5 found it on seven in an automated scan and on all eight with the option `--warnings off`.
 
 The article about this test is on [PostQuantum.com](https://postquantum.com/security-pqc/tls-scanners-miss-post-quantum/).
 
@@ -91,7 +91,7 @@ The second command builds 15 images from official packages and upstream projects
 
 ## Who ran the test
 
-The test was done by [Cryptosec.com](https://cryptosec.com/) (formerly Applied Quantum's PQC team) with two AI tools. Claude (Anthropic) set up and carried out the first run and the extra checks. Codex (OpenAI) wrote the scripts for the second run and carried it out. Claude then counted the raw output of the second run again with separate scripts.
+The test was done by [Cryptosec.com](https://cryptosec.com/), the new home of Applied Quantum's PQC team, with two AI tools. Claude (Anthropic) set up and carried out the first run and the extra checks. Codex (OpenAI) wrote the scripts for the second run and carried it out. Claude then counted the raw output of the second run again with separate scripts.
 
 If you find a mistake, please open an issue.
 
