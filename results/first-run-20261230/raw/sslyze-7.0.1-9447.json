@@ -1,0 +1,32 @@
+{
+  "invalid_server_strings": [],
+  "server_scan_results": [
+    {
+      "uuid": "d3ad9e1c-da57-4efd-a108-5e06aa8724b6",
+      "server_location": {
+        "hostname": "127.0.0.1",
+        "port": 9447,
+        "connection_type": "DIRECT",
+        "ip_address": "127.0.0.1",
+        "http_proxy_settings": null
+      },
+      "network_configuration": {
+        "tls_server_name_indication": "127.0.0.1",
+        "tls_opportunistic_encryption": null,
+        "tls_client_auth_credentials": null,
+        "xmpp_to_hostname": null,
+        "network_timeout": 5,
+        "network_max_retries": 3
+      },
+      "connectivity_status": "ERROR",
+      "connectivity_error_trace": "Traceback (most recent call last):\n  File \"/home/claude/lab/venvs/s7.0.1/lib/python3.13/site-packages/sslyze/scanner/_mass_connectivity_tester.py\", line 110, in run\n    tls_probing_result = check_connectivity_to_server(\n        server_location=scan_request.server_location,\n        network_configuration=scan_request.network_configuration,\n    )\n  File \"/home/claude/lab/venvs/s7.0.1/lib/python3.13/site-packages/sslyze/server_connectivity.py\", line 90, in check_connectivity_to_server\n    raise ServerTlsConfigurationNotSupported(\n    ...<3 lines>...\n    )\nsslyze.errors.ServerTlsConfigurationNotSupported: 127.0.0.1:9447 -> \"TLS probing failed: could not find a TLS version and cipher suite supported by the server\".\n",
+      "connectivity_result": null,
+      "scan_status": "ERROR_NO_CONNECTIVITY",
+      "scan_result": null
+    }
+  ],
+  "date_scans_started": "2026-12-30T14:18:04.714974Z",
+  "date_scans_completed": "2026-12-30T14:18:04.732515Z",
+  "sslyze_version": "7.0.1",
+  "sslyze_url": "https://github.com/nabla-c0d3/sslyze"
+}

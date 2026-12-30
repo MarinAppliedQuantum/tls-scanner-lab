@@ -1,0 +1,46 @@
+
+ Warning: Target is not a server name: results may be completely wrong, at minimum trust may show false results.
+
+ Start 2026-12-30 15:30:08        -->> 127.0.0.1:9442 (127.0.0.1) <<--
+
+ A record via:           supplied IP "127.0.0.1"
+ rDNS (127.0.0.1):       --
+ Service detected:       HTTP
+
+ Testing protocols via sockets except NPN+ALPN 
+
+ SSLv2      not offered (OK)
+ SSLv3      not offered (OK)
+ TLS 1      not offered
+ TLS 1.1    not offered
+ TLS 1.2    offered (OK)
+ TLS 1.3    offered (OK): final
+ NPN/SPDY   not offered
+ ALPN/HTTP2 http/1.1 (offered)
+
+ Testing robust forward secrecy (FS) -- omitting Null Authentication/Encryption, 3DES, RC4 
+
+ FS is offered (OK)           TLS_AES_256_GCM_SHA384
+                              TLS_CHACHA20_POLY1305_SHA256
+                              ECDHE-ECDSA-AES256-GCM-SHA384
+                              ECDHE-ECDSA-AES256-SHA384 ECDHE-ECDSA-AES256-SHA
+                              ECDHE-ECDSA-CHACHA20-POLY1305
+                              ECDHE-ECDSA-AES256-CCM
+                              ECDHE-ECDSA-CAMELLIA256-SHA384
+                              ECDHE-ECDSA-ARIA256-GCM-SHA384
+                              TLS_AES_128_GCM_SHA256
+                              ECDHE-ECDSA-AES128-GCM-SHA256
+                              ECDHE-ECDSA-AES128-SHA256 ECDHE-ECDSA-AES128-SHA
+                              ECDHE-ECDSA-AES128-CCM
+                              ECDHE-ECDSA-CAMELLIA128-SHA256
+                              ECDHE-ECDSA-ARIA128-GCM-SHA256 
+ KEMs offered                 X25519MLKEM768 
+ Elliptic curves offered:     prime256v1 X25519 
+ TLS 1.2 sig_algs offered:    ECDSA+SHA512 ECDSA+SHA384 ECDSA+SHA256 
+                              ECDSA+SHA224 
+ TLS 1.3 sig_algs offered:    ECDSA+SHA256 
+
+
+ Done 2026-12-30 15:30:28 [  25s] -->> 127.0.0.1:9442 (127.0.0.1) <<--
+
+

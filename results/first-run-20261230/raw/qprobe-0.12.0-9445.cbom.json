@@ -1,0 +1,88 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:e80ee247-9e0a-4799-83d3-51f4c075dc37",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T15:34:11.653Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "qProbe",
+          "version": "qprobe 0.12.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "127.0.0.1:9445"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:2c7075c63fd2effd",
+      "name": "ECDH (key-agree)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree",
+          "parameterSetIdentifier": "ECDH",
+          "executionEnvironment": "software-plain-ram",
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0,
+          "cryptoFunctions": [
+            "other"
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "quantakrypto:quantumVulnerable",
+          "value": "true"
+        },
+        {
+          "name": "quantakrypto:harvestNowDecryptLater",
+          "value": "true"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "127.0.0.1:9445:1",
+            "additionalContext": "CWE-327"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:732039cc21a6ba5c",
+      "name": "ECDSA (certificate)",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {}
+      },
+      "properties": [
+        {
+          "name": "quantakrypto:quantumVulnerable",
+          "value": "true"
+        },
+        {
+          "name": "quantakrypto:harvestNowDecryptLater",
+          "value": "false"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "127.0.0.1:9445:1",
+            "additionalContext": "CWE-326"
+          }
+        ]
+      }
+    }
+  ]
+}

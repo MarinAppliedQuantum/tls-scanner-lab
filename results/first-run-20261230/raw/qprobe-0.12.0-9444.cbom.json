@@ -1,0 +1,52 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:72793065-7cfd-40fe-8a4a-583932e8cac2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T15:34:11.474Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "qProbe",
+          "version": "qprobe 0.12.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "127.0.0.1:9444"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:732039cc21a6ba5c",
+      "name": "ECDSA (certificate)",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {}
+      },
+      "properties": [
+        {
+          "name": "quantakrypto:quantumVulnerable",
+          "value": "true"
+        },
+        {
+          "name": "quantakrypto:harvestNowDecryptLater",
+          "value": "false"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "127.0.0.1:9444:1",
+            "additionalContext": "CWE-326"
+          }
+        ]
+      }
+    }
+  ]
+}

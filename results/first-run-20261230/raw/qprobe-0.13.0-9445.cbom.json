@@ -1,0 +1,103 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:e26b387b-f357-4509-8e6a-de588e0cca3d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T15:34:13.306Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "qProbe",
+          "version": "qprobe 0.13.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "127.0.0.1:9445"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:2c7075c63fd2effd",
+      "name": "ECDH (key-agree)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree",
+          "executionEnvironment": "software-plain-ram",
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0,
+          "cryptoFunctions": [
+            "other"
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "quantakrypto:quantumVulnerable",
+          "value": "true"
+        },
+        {
+          "name": "quantakrypto:posture",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "quantakrypto:occurrenceCount",
+          "value": "1"
+        },
+        {
+          "name": "quantakrypto:harvestNowDecryptLater",
+          "value": "true"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "127.0.0.1:9445:1",
+            "additionalContext": "CWE-327"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto:732039cc21a6ba5c",
+      "name": "ECDSA (certificate)",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {}
+      },
+      "properties": [
+        {
+          "name": "quantakrypto:quantumVulnerable",
+          "value": "true"
+        },
+        {
+          "name": "quantakrypto:posture",
+          "value": "quantum-vulnerable"
+        },
+        {
+          "name": "quantakrypto:occurrenceCount",
+          "value": "1"
+        },
+        {
+          "name": "quantakrypto:harvestNowDecryptLater",
+          "value": "false"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "127.0.0.1:9445:1",
+            "additionalContext": "CWE-326"
+          }
+        ]
+      }
+    }
+  ]
+}

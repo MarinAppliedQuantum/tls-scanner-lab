@@ -1,0 +1,30 @@
+
+ CHECKING CONNECTIVITY TO SERVER(S)
+ ----------------------------------
+
+   127.0.0.1:9450            => 127.0.0.1 
+
+
+ SCAN RESULTS FOR 127.0.0.1:9450 - 127.0.0.1
+ -------------------------------------------
+
+ * Supported Groups:
+       Post-Quantum Key Exchange:         OK - Server supports at least one Post-Quantum/hybrid key exchange group. Connections that use such groups are protected against 'harvest now, decrypt later' attacks.
+       Supported Post-Quantum groups:     X25519MLKEM768
+       Rejected Post-Quantum groups:      MLKEM1024, MLKEM512, MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024, curveSM2MLKEM768
+
+       Elliptic Curve Key Exchange:       OK - The server supports at least one Elliptic Curve group.
+       Supported Elliptic Curve groups:   x25519
+       Rejected Elliptic Curve groups:    brainpoolP256r1, brainpoolP256r1tls13, brainpoolP384r1, brainpoolP384r1tls13, brainpoolP512r1, brainpoolP512r1tls13, curveSM2, secp160k1, secp160r1, secp160r2, secp192k1, secp192r1, secp224k1, secp224r1, secp256k1, secp256r1, secp384r1, secp521r1, sect163k1, sect163r1, sect163r2, sect193r1, sect193r2, sect233k1, sect233r1, sect239k1, sect283k1, sect283r1, sect409k1, sect409r1, sect571k1, sect571r1, x448
+
+       Supported Finite Field DH groups:  None
+       Rejected Finite Field DH groups:   ffdhe2048, ffdhe3072, ffdhe4096, ffdhe6144, ffdhe8192
+
+ SCANS COMPLETED IN 0.226762 S
+ -----------------------------
+
+ COMPLIANCE AGAINST TLS CONFIGURATION
+ ------------------------------------
+
+    Disabled; use --tls_config={intermediate, modern} or --custom_tls_config=path/to/profile.json.
+
