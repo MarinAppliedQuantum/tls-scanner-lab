@@ -1,0 +1,38 @@
+name: Retain verified December matrix archive
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/retain.yml']
+permissions: {}
+jobs:
+  archive:
+    if: github.repository == 'MarinAppliedQuantum/tls-scanner-lab' && github.event.repository.private == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Verify the exact private artifact before preserving it in this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18268945148/zip" > evidence.zip
+          echo 'afb22be7288ec07b52f806d5d999fa661e1f803802e1bb12f92349842bac5b2e  evidence.zip' | sha256sum -c
+          python3 - <<'PY'
+          import zipfile, json, base64, hashlib, re
+          from pathlib import Path
+          with zipfile.ZipFile("evidence.zip") as z:
+              assert len(z.infolist()) == 795 and z.testzip() is None
+              manifest, = (n for n in z.namelist() if n.endswith('SHA256SUMS'))
+              assert hashlib.sha256(z.read(manifest)).hexdigest() == 'a0d3e29dc0bad6f4779e8d3cb7a054ed6187e7f2eb7341cbe06ee6891b854e7b'
+              for line in z.read(manifest).decode().splitlines():
+                  digest, name = line.split('  ',1)
+                  contents=z.read(manifest[:-10]+name)
+                  assert digest==hashlib.sha256(contents).hexdigest()
+                  assert not re.search(b'-----BEGIN (?:EC |RSA |OPENSSH |ENCRYPTED )?PRIVATE KEY-----|github_pat_[A-Za-z0-9_]{40,}|gh[pousr]_[0-9A-Za-z]{30,}',contents)
+          print("Verified 794 entries and runner manifest")
+          Path("payload.json").write_text(json.dumps({"branch":"main","message":"Preserve checksum-verified raw results of TLS matrix 52814088885","content":base64.b64encode(Path("evidence.zip").read_bytes()).decode()}))
+          PY
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/results/52814088885/actions-52814088885.zip" --input payload.json --jq '.commit.sha'
