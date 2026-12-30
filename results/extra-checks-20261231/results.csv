@@ -1,0 +1,73 @@
+part,scanner,version,port,result,exit_code,started_utc,raw_file
+sslyze,SSLyze,6.3.1,9441,no mention,1,2026-12-30T23:19:38Z,sslyze-SSLyze-6.3.1-9441.txt
+sslyze,SSLyze,6.3.1,9442,no mention,1,2026-12-30T23:19:42Z,sslyze-SSLyze-6.3.1-9442.txt
+sslyze,SSLyze,6.3.1,9443,no mention,1,2026-12-30T23:19:42Z,sslyze-SSLyze-6.3.1-9443.txt
+sslyze,SSLyze,6.3.1,9444,scan failed,0,2026-12-30T23:19:43Z,sslyze-SSLyze-6.3.1-9444.txt
+sslyze,SSLyze,6.3.1,9445,no mention,1,2026-12-30T23:19:44Z,sslyze-SSLyze-6.3.1-9445.txt
+sslyze,SSLyze,6.3.1,9446,scan failed,0,2026-12-30T23:19:44Z,sslyze-SSLyze-6.3.1-9446.txt
+sslyze,SSLyze,6.3.1,9447,scan failed,0,2026-12-30T23:19:45Z,sslyze-SSLyze-6.3.1-9447.txt
+sslyze,SSLyze,6.3.1,9448,no mention,1,2026-12-30T23:19:45Z,sslyze-SSLyze-6.3.1-9448.txt
+sslyze,SSLyze,6.3.1,9449,no mention,1,2026-12-30T23:19:46Z,sslyze-SSLyze-6.3.1-9449.txt
+sslyze,SSLyze,7.0.0,9441,says none,1,2026-12-30T23:19:46Z,sslyze-SSLyze-7.0.0-9441.txt
+sslyze,SSLyze,7.0.0,9442,found,1,2026-12-30T23:19:47Z,sslyze-SSLyze-7.0.0-9442.txt
+sslyze,SSLyze,7.0.0,9443,found,1,2026-12-30T23:19:48Z,sslyze-SSLyze-7.0.0-9443.txt
+sslyze,SSLyze,7.0.0,9444,found,1,2026-12-30T23:19:49Z,sslyze-SSLyze-7.0.0-9444.txt
+sslyze,SSLyze,7.0.0,9445,found,1,2026-12-30T23:19:50Z,sslyze-SSLyze-7.0.0-9445.txt
+sslyze,SSLyze,7.0.0,9446,scan failed,0,2026-12-30T23:19:51Z,sslyze-SSLyze-7.0.0-9446.txt
+sslyze,SSLyze,7.0.0,9447,scan failed,0,2026-12-30T23:19:51Z,sslyze-SSLyze-7.0.0-9447.txt
+sslyze,SSLyze,7.0.0,9448,found,1,2026-12-30T23:19:51Z,sslyze-SSLyze-7.0.0-9448.txt
+sslyze,SSLyze,7.0.0,9449,found,1,2026-12-30T23:19:52Z,sslyze-SSLyze-7.0.0-9449.txt
+sslyze,SSLyze,7.0.1,9441,says none,1,2026-12-30T23:19:53Z,sslyze-SSLyze-7.0.1-9441.txt
+sslyze,SSLyze,7.0.1,9442,found,1,2026-12-30T23:19:54Z,sslyze-SSLyze-7.0.1-9442.txt
+sslyze,SSLyze,7.0.1,9443,found,1,2026-12-30T23:19:54Z,sslyze-SSLyze-7.0.1-9443.txt
+sslyze,SSLyze,7.0.1,9444,found,1,2026-12-30T23:19:55Z,sslyze-SSLyze-7.0.1-9444.txt
+sslyze,SSLyze,7.0.1,9445,found,1,2026-12-30T23:19:56Z,sslyze-SSLyze-7.0.1-9445.txt
+sslyze,SSLyze,7.0.1,9446,scan failed,0,2026-12-30T23:19:57Z,sslyze-SSLyze-7.0.1-9446.txt
+sslyze,SSLyze,7.0.1,9447,scan failed,0,2026-12-30T23:19:57Z,sslyze-SSLyze-7.0.1-9447.txt
+sslyze,SSLyze,7.0.1,9448,found,1,2026-12-30T23:19:58Z,sslyze-SSLyze-7.0.1-9448.txt
+sslyze,SSLyze,7.0.1,9449,found,1,2026-12-30T23:19:58Z,sslyze-SSLyze-7.0.1-9449.txt
+sslyze,SSLyze,7.1.0,9441,says none,1,2026-12-30T23:19:59Z,sslyze-SSLyze-7.1.0-9441.txt
+sslyze,SSLyze,7.1.0,9442,found,1,2026-12-30T23:20:00Z,sslyze-SSLyze-7.1.0-9442.txt
+sslyze,SSLyze,7.1.0,9443,found,1,2026-12-30T23:20:00Z,sslyze-SSLyze-7.1.0-9443.txt
+sslyze,SSLyze,7.1.0,9444,found,1,2026-12-30T23:20:01Z,sslyze-SSLyze-7.1.0-9444.txt
+sslyze,SSLyze,7.1.0,9445,found,1,2026-12-30T23:20:01Z,sslyze-SSLyze-7.1.0-9445.txt
+sslyze,SSLyze,7.1.0,9446,found,1,2026-12-30T23:20:02Z,sslyze-SSLyze-7.1.0-9446.txt
+sslyze,SSLyze,7.1.0,9447,found,1,2026-12-30T23:20:03Z,sslyze-SSLyze-7.1.0-9447.txt
+sslyze,SSLyze,7.1.0,9448,found,1,2026-12-30T23:20:03Z,sslyze-SSLyze-7.1.0-9448.txt
+sslyze,SSLyze,7.1.0,9449,found,1,2026-12-30T23:20:04Z,sslyze-SSLyze-7.1.0-9449.txt
+draft,sslscan,2.1.2,9451,TLS 1.3 disabled,0,2026-12-30T23:19:38Z,draft-sslscan-2.1.2-9451.txt
+draft,sslscan,2.1.2,9452,TLS 1.3 disabled,0,2026-12-30T23:19:38Z,draft-sslscan-2.1.2-9452.txt
+draft,sslscan,2.1.5,9451,TLS 1.3 disabled,0,2026-12-30T23:19:38Z,draft-sslscan-2.1.5-9451.txt
+draft,sslscan,2.1.5,9452,TLS 1.3 disabled,0,2026-12-30T23:19:38Z,draft-sslscan-2.1.5-9452.txt
+draft,sslscan,2.2.3,9451,TLS 1.3 disabled,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.3-9451.txt
+draft,sslscan,2.2.3,9452,found,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.3-9452.txt
+draft,sslscan,2.2.4,9451,TLS 1.3 disabled,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.4-9451.txt
+draft,sslscan,2.2.4,9452,found,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.4-9452.txt
+draft,sslscan,2.2.5,9451,found,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.5-9451.txt
+draft,sslscan,2.2.5,9452,found,0,2026-12-30T23:19:39Z,draft-sslscan-2.2.5-9452.txt
+draft,SSLyze,6.3.1,9451,scan failed,0,2026-12-30T23:19:39Z,draft-SSLyze-6.3.1-9451.txt
+draft,SSLyze,6.3.1,9452,scan failed,0,2026-12-30T23:19:41Z,draft-SSLyze-6.3.1-9452.txt
+draft,SSLyze,7.0.0,9451,scan failed,0,2026-12-30T23:19:41Z,draft-SSLyze-7.0.0-9451.txt
+draft,SSLyze,7.0.0,9452,found,1,2026-12-30T23:19:43Z,draft-SSLyze-7.0.0-9452.txt
+draft,SSLyze,7.0.1,9451,scan failed,0,2026-12-30T23:19:44Z,draft-SSLyze-7.0.1-9451.txt
+draft,SSLyze,7.0.1,9452,found,1,2026-12-30T23:19:47Z,draft-SSLyze-7.0.1-9452.txt
+draft,SSLyze,7.1.0,9451,found,1,2026-12-30T23:19:47Z,draft-SSLyze-7.1.0-9451.txt
+draft,SSLyze,7.1.0,9452,found,1,2026-12-30T23:19:49Z,draft-SSLyze-7.1.0-9452.txt
+draft,testssl.sh,3.2 rc3,9451,scan failed,245,2026-12-30T23:19:50Z,draft-testssl.sh-3.2rc3-9451.txt
+draft,testssl.sh,3.2 rc3,9452,scan failed,245,2026-12-30T23:19:55Z,draft-testssl.sh-3.2rc3-9452.txt
+draft,testssl.sh,3.2.2,9451,scan failed,245,2026-12-30T23:19:59Z,draft-testssl.sh-3.2.2-9451.txt
+draft,testssl.sh,3.2.2,9452,found,0,2026-12-30T23:20:06Z,draft-testssl.sh-3.2.2-9452.txt
+draft,testssl.sh,3.2.4,9451,scan failed,245,2026-12-30T23:20:29Z,draft-testssl.sh-3.2.4-9451.txt
+draft,testssl.sh,3.2.4,9452,found,0,2026-12-30T23:20:38Z,draft-testssl.sh-3.2.4-9452.txt
+draft,testssl.sh,3.2.5,9451,found,0,2026-12-30T23:21:14Z,draft-testssl.sh-3.2.5-9451.txt
+draft,testssl.sh,3.2.5,9452,found,0,2026-12-30T23:21:45Z,draft-testssl.sh-3.2.5-9452.txt
+draft,Nmap,7.94,9451,no TLS output,0,2026-12-30T23:22:21Z,draft-Nmap-7.94-9451.txt
+draft,Nmap,7.94,9452,no TLS output,0,2026-12-30T23:22:21Z,draft-Nmap-7.94-9452.txt
+draft,Nmap,7.98,9451,no TLS output,0,2026-12-30T23:22:21Z,draft-Nmap-7.98-9451.txt
+draft,Nmap,7.98,9452,no TLS output,0,2026-12-30T23:22:22Z,draft-Nmap-7.98-9452.txt
+draft,Nmap,7.99,9451,no TLS output,0,2026-12-30T23:22:22Z,draft-Nmap-7.99-9451.txt
+draft,Nmap,7.99,9452,no TLS output,0,2026-12-30T23:22:22Z,draft-Nmap-7.99-9452.txt
+draft,qprobe,0.12.0,9451,"connection failed, score 100",0,2026-12-30T23:22:22Z,draft-qprobe-0.12.0-9451.txt
+draft,qprobe,0.12.0,9452,"hybrid check failed, score 100",0,2026-12-30T23:22:22Z,draft-qprobe-0.12.0-9452.txt
+draft,qprobe,0.13.0,9451,"connection failed, score None",2,2026-12-30T23:22:23Z,draft-qprobe-0.13.0-9451.txt
+draft,qprobe,0.13.0,9452,"hybrid check failed, score 100",0,2026-12-30T23:22:23Z,draft-qprobe-0.13.0-9452.txt
