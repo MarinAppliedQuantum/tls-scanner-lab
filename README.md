@@ -39,6 +39,8 @@ The servers ran on the test machines themselves. Nothing on the internet was sca
 - **TLS 1.3 disabled:** what sslscan reports, although these servers accept TLS 1.3.
 - **no TLS output:** Nmap lists the open port and prints nothing about TLS.
 
+The failures on ports 9446 and 9447 were known to two of the developers. A user [reported them for SSLyze](https://github.com/nabla-c0d3/sslyze/issues/755) on December 10, and [sslscan's change log](https://github.com/rbsec/sslscan/blob/2.2.5/Changelog) credits a user for the same fix. SSLyze 7.1.0 and sslscan 2.2.5 contain the corrections.
+
 testssl.sh 3.2 rc3, 3.2.2 and 3.2.4 are Ubuntu's packages. Version 3.2.5 is the official download with its own copy of OpenSSL. How testssl.sh behaves with other copies and options is described in the [first run](results/first-run-20261230/README.md).
 
 **The servers**
