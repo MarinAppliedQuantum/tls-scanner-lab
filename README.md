@@ -91,7 +91,7 @@ The second command builds 15 images from official packages and upstream projects
 
 ## Who ran the test
 
-The test was done by [Cryptosec.com](https://cryptosec.com/) (formerly Applied Quantum's PQC team). Two AI tools did the technical work. Claude (Anthropic) set up and carried out the first run and the extra checks. Codex (OpenAI) wrote the scripts for the second run and carried it out. Claude then counted the raw output of the second run again with separate scripts.
+The test was done by [Cryptosec.com](https://cryptosec.com/) (formerly Applied Quantum's PQC team) with two AI tools. Claude (Anthropic) set up and carried out the first run and the extra checks. Codex (OpenAI) wrote the scripts for the second run and carried it out. Claude then counted the raw output of the second run again with separate scripts.
 
 If you find a mistake, please open an issue.
 
