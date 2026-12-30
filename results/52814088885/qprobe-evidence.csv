@@ -1,0 +1,37 @@
+version,port,mode,exit,status,evidence,raw
+0.12.0,9441,json,1,no-hybrid-selected,id=29 selected=False HRR=False error= score=90 inventory=ECDSA X25519,qprobe-0.12.0/qprobe-json-9441
+0.12.0,9442,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.12.0/qprobe-json-9442
+0.12.0,9443,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.12.0/qprobe-json-9443
+0.12.0,9444,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.12.0/qprobe-json-9444
+0.12.0,9445,json,1,retry-request,id=23 selected=False HRR=True error= score=90 inventory=ECDH ECDSA,qprobe-0.12.0/qprobe-json-9445
+0.12.0,9446,json,0,incomplete,id= selected=False HRR= error=connection closed score=100 inventory=,qprobe-0.12.0/qprobe-json-9446
+0.12.0,9447,json,0,incomplete,id= selected=False HRR= error=connection closed score=100 inventory=,qprobe-0.12.0/qprobe-json-9447
+0.12.0,9448,json,1,hybrid-probe-error,id= selected=False HRR= error=connection closed score=90 inventory=ECDH ECDSA,qprobe-0.12.0/qprobe-json-9448
+0.12.0,9449,json,1,no-hybrid-selected,id=29 selected=False HRR=False error= score=90 inventory=ECDSA X25519,qprobe-0.12.0/qprobe-json-9449
+0.12.0,9441,cbom,1,components-present,ECDSA (certificate) X25519 (key-agree),qprobe-0.12.0/qprobe-cbom-9441
+0.12.0,9442,cbom,1,components-present,ECDSA (certificate),qprobe-0.12.0/qprobe-cbom-9442
+0.12.0,9443,cbom,1,components-present,ECDSA (certificate),qprobe-0.12.0/qprobe-cbom-9443
+0.12.0,9444,cbom,1,components-present,ECDSA (certificate),qprobe-0.12.0/qprobe-cbom-9444
+0.12.0,9445,cbom,1,components-present,ECDH (key-agree) ECDSA (certificate),qprobe-0.12.0/qprobe-cbom-9445
+0.12.0,9446,cbom,0,empty-components,zero components,qprobe-0.12.0/qprobe-cbom-9446
+0.12.0,9447,cbom,0,empty-components,zero components,qprobe-0.12.0/qprobe-cbom-9447
+0.12.0,9448,cbom,1,components-present,ECDH (key-agree) ECDSA (certificate),qprobe-0.12.0/qprobe-cbom-9448
+0.12.0,9449,cbom,1,components-present,ECDSA (certificate) X25519 (key-agree),qprobe-0.12.0/qprobe-cbom-9449
+0.13.0,9441,json,1,no-hybrid-selected,id=29 selected=False HRR=False error= score=90 inventory=ECDSA X25519,qprobe-0.13.0/qprobe-json-9441
+0.13.0,9442,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.13.0/qprobe-json-9442
+0.13.0,9443,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.13.0/qprobe-json-9443
+0.13.0,9444,json,1,hybrid-indicated,id=4588 selected=True HRR=False error= score=97 inventory=ECDSA,qprobe-0.13.0/qprobe-json-9444
+0.13.0,9445,json,1,retry-request,id=23 selected=False HRR=True error= score=90 inventory=ECDH ECDSA,qprobe-0.13.0/qprobe-json-9445
+0.13.0,9446,json,2,incomplete,id= selected=False HRR= error=connection closed score=None inventory=,qprobe-0.13.0/qprobe-json-9446
+0.13.0,9447,json,2,incomplete,id= selected=False HRR= error=connection closed score=None inventory=,qprobe-0.13.0/qprobe-json-9447
+0.13.0,9448,json,1,hybrid-probe-error,id= selected=False HRR= error=connection closed score=90 inventory=ECDH ECDSA,qprobe-0.13.0/qprobe-json-9448
+0.13.0,9449,json,1,no-hybrid-selected,id=29 selected=False HRR=False error= score=90 inventory=ECDSA X25519,qprobe-0.13.0/qprobe-json-9449
+0.13.0,9441,cbom,1,components-present,ECDSA (certificate) X25519 (key-agree),qprobe-0.13.0/qprobe-cbom-9441
+0.13.0,9442,cbom,1,components-present,ECDSA (certificate),qprobe-0.13.0/qprobe-cbom-9442
+0.13.0,9443,cbom,1,components-present,ECDSA (certificate),qprobe-0.13.0/qprobe-cbom-9443
+0.13.0,9444,cbom,1,components-present,ECDSA (certificate),qprobe-0.13.0/qprobe-cbom-9444
+0.13.0,9445,cbom,1,components-present,ECDH (key-agree) ECDSA (certificate),qprobe-0.13.0/qprobe-cbom-9445
+0.13.0,9446,cbom,2,empty-components,zero components,qprobe-0.13.0/qprobe-cbom-9446
+0.13.0,9447,cbom,2,empty-components,zero components,qprobe-0.13.0/qprobe-cbom-9447
+0.13.0,9448,cbom,1,components-present,ECDH (key-agree) ECDSA (certificate),qprobe-0.13.0/qprobe-cbom-9448
+0.13.0,9449,cbom,1,components-present,ECDSA (certificate) X25519 (key-agree),qprobe-0.13.0/qprobe-cbom-9449

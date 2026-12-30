@@ -8,6 +8,12 @@ The original 144 scanner observations and 37 testssl.sh variations are compared 
 
 The article and editorial materials stay outside this repository.
 
+## Verified results
+
+[30 December 2026 results and raw evidence](results/52814088885/) · [Actions run](https://github.com/MarinAppliedQuantum/tls-scanner-lab/actions/runs/52814088885)
+
+All 144 main classifications, 37 extra testssl.sh results and 36 qProbe comparisons matched the archived observations. All 81 OpenSSL controls behaved as expected. Nine builds detected the P-384 hybrid with P-384 also available. Three detected it when mandatory. The results page explains the command and exit-code differences.
+
 ## Running the comparison
 
 Use the Actions tab to run the TLS matrix on GitHub-hosted Ubuntu. The same scripts can be run on a disposable x86-64 Linux host with Python 3.11+ and Docker BuildKit. First run `python3 -B check.py`, then `python3 -B run.py`. The latter builds 15 images from official packages and upstream projects and starts the isolated lab. Test clients can only connect to a loopback listener in the lab namespace. No host paths are mounted in the containers. The lab records exact commands, outputs and exit codes in a new lab-* directory.

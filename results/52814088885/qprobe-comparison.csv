@@ -1,0 +1,37 @@
+version,port,mode,status,exit,raw_prefix,old_selected_X25519MLKEM768,selected_X25519MLKEM768,old_group_id,group_id,old_hello_retry,hello_retry,old_hybrid_error,hybrid_error,old_normal_tls,normal_tls,old_probe_complete,probe_complete,old_score,score,old_positives,positives,old_JSON_inventory,JSON_inventory,comparison,differences,old_CBOM_components,CBOM_components,old_CBOM_names_MLKEM,CBOM_names_MLKEM
+0.12.0,9441,json,no-hybrid-selected,1,qprobe-0.12.0/qprobe-json-9441,False,False,29,29,False,False,,,TLSv1.3,TLSv1.3,,,90,90,,,ECDSA; X25519,ECDSA; X25519,same,,,,,
+0.12.0,9441,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9441,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate); X25519 (key-agree),ECDSA (certificate); X25519 (key-agree),False,False
+0.12.0,9442,json,hybrid-indicated,1,qprobe-0.12.0/qprobe-json-9442,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,,,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.12.0,9442,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9442,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.12.0,9443,json,hybrid-indicated,1,qprobe-0.12.0/qprobe-json-9443,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,,,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.12.0,9443,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9443,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.12.0,9444,json,hybrid-indicated,1,qprobe-0.12.0/qprobe-json-9444,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,,,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.12.0,9444,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9444,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.12.0,9445,json,retry-request,1,qprobe-0.12.0/qprobe-json-9445,False,False,23,23,True,True,,,TLSv1.3,TLSv1.3,,,90,90,,,ECDH; ECDSA,ECDH; ECDSA,same,,,,,
+0.12.0,9445,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9445,,,,,,,,,,,,,,,,,,,same,,ECDH (key-agree); ECDSA (certificate),ECDH (key-agree); ECDSA (certificate),False,False
+0.12.0,9446,json,incomplete,0,qprobe-0.12.0/qprobe-json-9446,False,False,,,,,connection closed,connection closed,failed,failed,,,100,100,,,,,same,,,,,
+0.12.0,9446,cbom,empty-components,0,qprobe-0.12.0/qprobe-cbom-9446,,,,,,,,,,,,,,,,,,,same,,,,False,False
+0.12.0,9447,json,incomplete,0,qprobe-0.12.0/qprobe-json-9447,False,False,,,,,connection closed,connection closed,failed,failed,,,100,100,,,,,same,,,,,
+0.12.0,9447,cbom,empty-components,0,qprobe-0.12.0/qprobe-cbom-9447,,,,,,,,,,,,,,,,,,,same,,,,False,False
+0.12.0,9448,json,hybrid-probe-error,1,qprobe-0.12.0/qprobe-json-9448,False,False,,,,,connection closed,connection closed,TLSv1.3,TLSv1.3,,,90,90,,,ECDH; ECDSA,ECDH; ECDSA,same,,,,,
+0.12.0,9448,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9448,,,,,,,,,,,,,,,,,,,same,,ECDH (key-agree); ECDSA (certificate),ECDH (key-agree); ECDSA (certificate),False,False
+0.12.0,9449,json,no-hybrid-selected,1,qprobe-0.12.0/qprobe-json-9449,False,False,29,29,False,False,,,TLSv1.3,TLSv1.3,,,90,90,,,ECDSA; X25519,ECDSA; X25519,same,,,,,
+0.12.0,9449,cbom,components-present,1,qprobe-0.12.0/qprobe-cbom-9449,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate); X25519 (key-agree),ECDSA (certificate); X25519 (key-agree),False,False
+0.13.0,9441,json,no-hybrid-selected,1,qprobe-0.13.0/qprobe-json-9441,False,False,29,29,False,False,,,TLSv1.3,TLSv1.3,True,True,90,90,,,ECDSA; X25519,ECDSA; X25519,same,,,,,
+0.13.0,9441,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9441,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate); X25519 (key-agree),ECDSA (certificate); X25519 (key-agree),False,False
+0.13.0,9442,json,hybrid-indicated,1,qprobe-0.13.0/qprobe-json-9442,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,True,True,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.13.0,9442,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9442,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.13.0,9443,json,hybrid-indicated,1,qprobe-0.13.0/qprobe-json-9443,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,True,True,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.13.0,9443,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9443,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.13.0,9444,json,hybrid-indicated,1,qprobe-0.13.0/qprobe-json-9444,True,True,4588,4588,False,False,,,TLSv1.3,TLSv1.3,True,True,97,97,PQC-hybrid TLS (X25519MLKEM768) selected,PQC-hybrid TLS (X25519MLKEM768) selected,ECDSA,ECDSA,same,,,,,
+0.13.0,9444,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9444,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate),ECDSA (certificate),False,False
+0.13.0,9445,json,retry-request,1,qprobe-0.13.0/qprobe-json-9445,False,False,23,23,True,True,,,TLSv1.3,TLSv1.3,True,True,90,90,,,ECDH; ECDSA,ECDH; ECDSA,same,,,,,
+0.13.0,9445,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9445,,,,,,,,,,,,,,,,,,,same,,ECDH (key-agree); ECDSA (certificate),ECDH (key-agree); ECDSA (certificate),False,False
+0.13.0,9446,json,incomplete,2,qprobe-0.13.0/qprobe-json-9446,False,False,,,,,connection closed,connection closed,failed,failed,False,False,,,,,,,same,,,,,
+0.13.0,9446,cbom,empty-components,2,qprobe-0.13.0/qprobe-cbom-9446,,,,,,,,,,,,,,,,,,,same,,,,False,False
+0.13.0,9447,json,incomplete,2,qprobe-0.13.0/qprobe-json-9447,False,False,,,,,connection closed,connection closed,failed,failed,False,False,,,,,,,same,,,,,
+0.13.0,9447,cbom,empty-components,2,qprobe-0.13.0/qprobe-cbom-9447,,,,,,,,,,,,,,,,,,,same,,,,False,False
+0.13.0,9448,json,hybrid-probe-error,1,qprobe-0.13.0/qprobe-json-9448,False,False,,,,,connection closed,connection closed,TLSv1.3,TLSv1.3,True,True,90,90,,,ECDH; ECDSA,ECDH; ECDSA,same,,,,,
+0.13.0,9448,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9448,,,,,,,,,,,,,,,,,,,same,,ECDH (key-agree); ECDSA (certificate),ECDH (key-agree); ECDSA (certificate),False,False
+0.13.0,9449,json,no-hybrid-selected,1,qprobe-0.13.0/qprobe-json-9449,False,False,29,29,False,False,,,TLSv1.3,TLSv1.3,True,True,90,90,,,ECDSA; X25519,ECDSA; X25519,same,,,,,
+0.13.0,9449,cbom,components-present,1,qprobe-0.13.0/qprobe-cbom-9449,,,,,,,,,,,,,,,,,,,same,,ECDSA (certificate); X25519 (key-agree),ECDSA (certificate); X25519 (key-agree),False,False

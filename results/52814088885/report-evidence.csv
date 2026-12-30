@@ -1,0 +1,182 @@
+series,tool,job,version,mode,port,group,hit,extra,proof,status,exit,raw
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9441,,0,,secp256r1 x25519,none-named,0,sslscan-2.2.3/sslscan-groups-9441
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9442,X25519MLKEM768,1,,secp256r1 x25519 X25519MLKEM768,named,0,sslscan-2.2.3/sslscan-groups-9442
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9443,X25519MLKEM768,1,,secp256r1 secp384r1 secp521r1 x25519 x448 ffdhe2048 ffdhe3072 X25519MLKEM768,named,0,sslscan-2.2.3/sslscan-groups-9443
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9444,X25519MLKEM768,1,,X25519MLKEM768,named,0,sslscan-2.2.3/sslscan-groups-9444
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9445,SecP256r1MLKEM768,1,,secp256r1 SecP256r1MLKEM768,named,0,sslscan-2.2.3/sslscan-groups-9445
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9446,,0,,reported TLSv1.3 disabled,reported-disabled,0,sslscan-2.2.3/sslscan-groups-9446
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9447,,0,,reported TLSv1.3 disabled,reported-disabled,0,sslscan-2.2.3/sslscan-groups-9447
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9448,SecP384r1MLKEM1024,1,,secp384r1 SecP384r1MLKEM1024,named,0,sslscan-2.2.3/sslscan-groups-9448
+main,sslscan,sslscan-2.2.3,2.2.3 OpenSSL 3.5.5 27 Jan 2026,groups,9449,MLKEM1024 MLKEM768,1,,x25519 MLKEM768 MLKEM1024,named,0,sslscan-2.2.3/sslscan-groups-9449
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9441,,0,,secp256r1 x25519,none-named,0,sslscan-2.2.4/sslscan-groups-9441
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9442,X25519MLKEM768,1,,secp256r1 x25519 X25519MLKEM768,named,0,sslscan-2.2.4/sslscan-groups-9442
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9443,X25519MLKEM768,1,,secp256r1 secp384r1 secp521r1 x25519 x448 ffdhe2048 ffdhe3072 X25519MLKEM768,named,0,sslscan-2.2.4/sslscan-groups-9443
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9444,X25519MLKEM768,1,,X25519MLKEM768,named,0,sslscan-2.2.4/sslscan-groups-9444
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9445,SecP256r1MLKEM768,1,,secp256r1 SecP256r1MLKEM768,named,0,sslscan-2.2.4/sslscan-groups-9445
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9446,,0,,reported TLSv1.3 disabled,reported-disabled,0,sslscan-2.2.4/sslscan-groups-9446
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9447,,0,,reported TLSv1.3 disabled,reported-disabled,0,sslscan-2.2.4/sslscan-groups-9447
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9448,SecP384r1MLKEM1024,1,,secp384r1 SecP384r1MLKEM1024,named,0,sslscan-2.2.4/sslscan-groups-9448
+main,sslscan,sslscan-2.2.4,2.2.4 OpenSSL 3.5.5 27 Jan 2026,groups,9449,MLKEM1024 MLKEM768,1,,x25519 MLKEM768 MLKEM1024,named,0,sslscan-2.2.4/sslscan-groups-9449
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9441,,0,,secp256r1 x25519,none-named,0,sslscan-2.2.5/sslscan-groups-9441
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9442,X25519MLKEM768,1,,secp256r1 x25519 X25519MLKEM768,named,0,sslscan-2.2.5/sslscan-groups-9442
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9443,X25519MLKEM768,1,,secp256r1 secp384r1 secp521r1 x25519 x448 ffdhe2048 ffdhe3072 X25519MLKEM768,named,0,sslscan-2.2.5/sslscan-groups-9443
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9444,X25519MLKEM768,1,,X25519MLKEM768,named,0,sslscan-2.2.5/sslscan-groups-9444
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9445,SecP256r1MLKEM768,1,,secp256r1 SecP256r1MLKEM768,named,0,sslscan-2.2.5/sslscan-groups-9445
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9446,SecP384r1MLKEM1024,1,,SecP384r1MLKEM1024,named,0,sslscan-2.2.5/sslscan-groups-9446
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9447,MLKEM1024,1,,MLKEM1024,named,0,sslscan-2.2.5/sslscan-groups-9447
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9448,SecP384r1MLKEM1024,1,,secp384r1 SecP384r1MLKEM1024,named,0,sslscan-2.2.5/sslscan-groups-9448
+main,sslscan,sslscan-2.2.5,2.2.5 OpenSSL 3.5.5 27 Jan 2026,groups,9449,MLKEM1024 MLKEM768,1,,x25519 MLKEM768 MLKEM1024,named,0,sslscan-2.2.5/sslscan-groups-9449
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9441,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9441
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9442,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9442
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9443,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9443
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9444,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-6.3.1/sslyze-groups-9444
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9445,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9445
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9446,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-6.3.1/sslyze-groups-9446
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9447,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-6.3.1/sslyze-groups-9447
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9448,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9448
+main,sslyze,sslyze-6.3.1,6.3.1,groups,9449,,0,,curves check only,no-group-check,0,sslyze-6.3.1/sslyze-groups-9449
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9441,,0,,no accepted PQ group,explicit-negative,0,sslyze-7.0.0/sslyze-groups-9441
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9442,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.0/sslyze-groups-9442
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9443,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.0/sslyze-groups-9443
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9444,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.0/sslyze-groups-9444
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9445,SecP256r1MLKEM768,1,,Supported Post-Quantum groups:     SecP256r1MLKEM768,named,0,sslyze-7.0.0/sslyze-groups-9445
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9446,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-7.0.0/sslyze-groups-9446
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9447,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-7.0.0/sslyze-groups-9447
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9448,SecP384r1MLKEM1024,1,,Supported Post-Quantum groups:     SecP384r1MLKEM1024,named,0,sslyze-7.0.0/sslyze-groups-9448
+main,sslyze,sslyze-7.0.0,7.0.0,groups,9449,MLKEM1024 MLKEM768,1,,"Supported Post-Quantum groups:     MLKEM1024, MLKEM768",named,0,sslyze-7.0.0/sslyze-groups-9449
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9441,,0,,no accepted PQ group,explicit-negative,0,sslyze-7.0.1/sslyze-groups-9441
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9442,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.1/sslyze-groups-9442
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9443,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.1/sslyze-groups-9443
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9444,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.0.1/sslyze-groups-9444
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9445,SecP256r1MLKEM768,1,,Supported Post-Quantum groups:     SecP256r1MLKEM768,named,0,sslyze-7.0.1/sslyze-groups-9445
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9446,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-7.0.1/sslyze-groups-9446
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9447,,0,,ERROR_NO_CONNECTIVITY,incomplete,0,sslyze-7.0.1/sslyze-groups-9447
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9448,SecP384r1MLKEM1024,1,,Supported Post-Quantum groups:     SecP384r1MLKEM1024,named,0,sslyze-7.0.1/sslyze-groups-9448
+main,sslyze,sslyze-7.0.1,7.0.1,groups,9449,MLKEM1024 MLKEM768,1,,"Supported Post-Quantum groups:     MLKEM1024, MLKEM768",named,0,sslyze-7.0.1/sslyze-groups-9449
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9441,,0,,no accepted PQ group,explicit-negative,0,sslyze-7.1.0/sslyze-groups-9441
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9442,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.1.0/sslyze-groups-9442
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9443,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.1.0/sslyze-groups-9443
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9444,X25519MLKEM768,1,,Supported Post-Quantum groups:     X25519MLKEM768,named,0,sslyze-7.1.0/sslyze-groups-9444
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9445,SecP256r1MLKEM768,1,,Supported Post-Quantum groups:     SecP256r1MLKEM768,named,0,sslyze-7.1.0/sslyze-groups-9445
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9446,SecP384r1MLKEM1024,1,,Supported Post-Quantum groups:     SecP384r1MLKEM1024,named,0,sslyze-7.1.0/sslyze-groups-9446
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9447,MLKEM1024,1,,Supported Post-Quantum groups:     MLKEM1024,named,0,sslyze-7.1.0/sslyze-groups-9447
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9448,SecP384r1MLKEM1024,1,,Supported Post-Quantum groups:     SecP384r1MLKEM1024,named,0,sslyze-7.1.0/sslyze-groups-9448
+main,sslyze,sslyze-7.1.0,7.1.0,groups,9449,MLKEM1024 MLKEM768,1,,"Supported Post-Quantum groups:     MLKEM1024, MLKEM768",named,0,sslyze-7.1.0/sslyze-groups-9449
+extra,testssl,testssl-3.2.4,3.2.4,auto-batch,9449,,0,,initial connection failed,incomplete,245,testssl-3.2.4/testssl-auto-batch-9449
+extra,testssl,testssl-3.2.4,3.2.4,auto-batch,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.4/testssl-auto-batch-9446
+extra,testssl,testssl-3.2.4,3.2.4,auto-batch,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.4/testssl-auto-batch-9447
+extra,testssl,testssl-3.2.4,3.2.4,system-batch,9446,,0,,initial connection failed,incomplete,245,testssl-3.2.4/testssl-system-batch-9446
+extra,testssl,testssl-3.2.4,3.2.4,system-batch,9447,,0,,initial connection failed,incomplete,245,testssl-3.2.4/testssl-system-batch-9447
+extra,testssl,testssl-3.2.4,3.2.4,system-batch,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024,named,0,testssl-3.2.4/testssl-system-batch-9449
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-batch-9444
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9441,,0,,KEMs offered                 None,explicit-negative,0,testssl-3.2.5/testssl-auto-batch-9441
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-auto-batch-9442
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-auto-batch-9443
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-batch-9446
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,testssl-3.2.5/testssl-auto-batch-9445
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9449,,0,,initial connection failed,incomplete,245,testssl-3.2.5/testssl-auto-batch-9449
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-batch-9447
+main,testssl,testssl-3.2.5,3.2.5,auto-batch,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-batch-9448
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-off-9444
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9441,,0,,KEMs offered                 None,explicit-negative,0,testssl-3.2.5/testssl-auto-off-9441
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-auto-off-9442
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-auto-off-9443
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-off-9446
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-off-9447
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,testssl-3.2.5/testssl-auto-off-9445
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / automatic OpenSSL switch,named,0,testssl-3.2.5/testssl-auto-off-9448
+extra,testssl,testssl-3.2.5,3.2.5,auto-off,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024 / connection warning,named,1,testssl-3.2.5/testssl-auto-off-9449
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9441,,0,,KEMs offered                 None,explicit-negative,0,testssl-3.2.5/testssl-system-batch-9441
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-batch-9444
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9446,,0,,initial connection failed,incomplete,245,testssl-3.2.5/testssl-system-batch-9446
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-batch-9442
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9447,,0,,initial connection failed,incomplete,245,testssl-3.2.5/testssl-system-batch-9447
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-batch-9443
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024,named,0,testssl-3.2.5/testssl-system-batch-9448
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,testssl-3.2.5/testssl-system-batch-9445
+extra,testssl,testssl-3.2.5,3.2.5,system-batch,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024,named,0,testssl-3.2.5/testssl-system-batch-9449
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9441,,0,,KEMs offered                 None,explicit-negative,0,testssl-3.2.5/testssl-system-off-9441
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-off-9444
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-off-9442
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,testssl-3.2.5/testssl-system-off-9443
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,testssl-3.2.5/testssl-system-off-9445
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / connection warning,named,0,testssl-3.2.5/testssl-system-off-9446
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024,named,0,testssl-3.2.5/testssl-system-off-9448
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / connection warning,named,0,testssl-3.2.5/testssl-system-off-9447
+extra,testssl,testssl-3.2.5,3.2.5,system-off,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024,named,0,testssl-3.2.5/testssl-system-off-9449
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9441,,0,,secp256r1 x25519,none-named,0,ubuntu-24.04/sslscan-groups-9441
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9442,,0,,secp256r1 x25519,none-named,0,ubuntu-24.04/sslscan-groups-9442
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9443,,0,,secp256r1 secp384r1 secp521r1 x25519 x448 ffdhe2048 ffdhe3072,none-named,0,ubuntu-24.04/sslscan-groups-9443
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9444,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-24.04/sslscan-groups-9444
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9445,,0,,secp256r1,none-named,0,ubuntu-24.04/sslscan-groups-9445
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9446,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-24.04/sslscan-groups-9446
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9447,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-24.04/sslscan-groups-9447
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9448,,0,,secp384r1,none-named,0,ubuntu-24.04/sslscan-groups-9448
+main,sslscan,ubuntu-24.04,[1;34m		2.1.2 		OpenSSL 3.0.13 30 Jan 2024 [0m,groups,9449,,0,,x25519,none-named,0,ubuntu-24.04/sslscan-groups-9449
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9441,,0,,secp256r1,none-named,0,ubuntu-24.04/nmap-cipher-list-9441
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9442,,0,,secp256r1,none-named,0,ubuntu-24.04/nmap-cipher-list-9442
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9443,,0,,secp256r1,none-named,0,ubuntu-24.04/nmap-cipher-list-9443
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9444,,0,,no group in output,no-tls-output,0,ubuntu-24.04/nmap-cipher-list-9444
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9445,,0,,secp256r1,none-named,0,ubuntu-24.04/nmap-cipher-list-9445
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9446,,0,,no group in output,no-tls-output,0,ubuntu-24.04/nmap-cipher-list-9446
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9447,,0,,no group in output,no-tls-output,0,ubuntu-24.04/nmap-cipher-list-9447
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9448,,0,,secp384r1,none-named,0,ubuntu-24.04/nmap-cipher-list-9448
+main,nmap,ubuntu-24.04,Nmap version 7.94SVN ( https://nmap.org ),cipher-list,9449,,0,,ecdh_x25519,none-named,0,ubuntu-24.04/nmap-cipher-list-9449
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9444,,0,,initial connection failed,incomplete,245,ubuntu-24.04/testssl-distro-batch-9444
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9442,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9442
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9441,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9441
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9443,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9443
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9445,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9445
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9446,,0,,initial connection failed,incomplete,245,ubuntu-24.04/testssl-distro-batch-9446
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9447,,0,,initial connection failed,incomplete,245,ubuntu-24.04/testssl-distro-batch-9447
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9448,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9448
+main,testssl,ubuntu-24.04,3.2~rc3+dfsg-1,distro-batch,9449,,0,,no KEM line,omitted,0,ubuntu-24.04/testssl-distro-batch-9449
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9441,,0,,secp256r1 x25519,none-named,0,ubuntu-26.04/sslscan-groups-9441
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9442,,0,,secp256r1 x25519,none-named,0,ubuntu-26.04/sslscan-groups-9442
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9443,,0,,secp256r1 secp384r1 secp521r1 x25519 x448 ffdhe2048 ffdhe3072,none-named,0,ubuntu-26.04/sslscan-groups-9443
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9444,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-26.04/sslscan-groups-9444
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9445,,0,,secp256r1,none-named,0,ubuntu-26.04/sslscan-groups-9445
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9446,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-26.04/sslscan-groups-9446
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9447,,0,,reported TLSv1.3 disabled,reported-disabled,0,ubuntu-26.04/sslscan-groups-9447
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9448,,0,,secp384r1,none-named,0,ubuntu-26.04/sslscan-groups-9448
+main,sslscan,ubuntu-26.04,[1;34m		2.1.5 		OpenSSL 3.5.5 27 Jan 2026 [0m,groups,9449,,0,,x25519,none-named,0,ubuntu-26.04/sslscan-groups-9449
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9441,,0,,secp256r1,none-named,0,ubuntu-26.04/nmap-cipher-list-9441
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9442,,0,,secp256r1,none-named,0,ubuntu-26.04/nmap-cipher-list-9442
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9443,X25519MLKEM768,1,,X25519MLKEM768,named,0,ubuntu-26.04/nmap-cipher-list-9443
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9444,X25519MLKEM768,1,,X25519MLKEM768,named,0,ubuntu-26.04/nmap-cipher-list-9444
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9445,,0,,secp256r1,none-named,0,ubuntu-26.04/nmap-cipher-list-9445
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9446,,0,,no group in output,no-tls-output,0,ubuntu-26.04/nmap-cipher-list-9446
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9447,,0,,no group in output,no-tls-output,0,ubuntu-26.04/nmap-cipher-list-9447
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9448,,0,,secp384r1,none-named,0,ubuntu-26.04/nmap-cipher-list-9448
+main,nmap,ubuntu-26.04,Nmap version 7.98 ( https://nmap.org ),cipher-list,9449,,0,,ecdh_x25519,none-named,0,ubuntu-26.04/nmap-cipher-list-9449
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.04/testssl-distro-batch-9444
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.04/testssl-distro-batch-9442
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9441,,0,,no KEM line,omitted,0,ubuntu-26.04/testssl-distro-batch-9441
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9447,,0,,initial connection failed,incomplete,245,ubuntu-26.04/testssl-distro-batch-9447
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.04/testssl-distro-batch-9443
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9446,,0,,initial connection failed,incomplete,245,ubuntu-26.04/testssl-distro-batch-9446
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,ubuntu-26.04/testssl-distro-batch-9445
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024,named,0,ubuntu-26.04/testssl-distro-batch-9448
+main,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-batch,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024,named,0,ubuntu-26.04/testssl-distro-batch-9449
+extra,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-off,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / connection warning,named,0,ubuntu-26.04/testssl-distro-off-9447
+extra,testssl,ubuntu-26.04,3.2.2+dfsg-1,distro-off,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / connection warning,named,0,ubuntu-26.04/testssl-distro-off-9446
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9441,,0,,secp256r1,none-named,0,ubuntu-26.10/nmap-cipher-list-9441
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9442,,0,,secp256r1,none-named,0,ubuntu-26.10/nmap-cipher-list-9442
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9443,X25519MLKEM768,1,,X25519MLKEM768,named,0,ubuntu-26.10/nmap-cipher-list-9443
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9444,X25519MLKEM768,1,,X25519MLKEM768,named,0,ubuntu-26.10/nmap-cipher-list-9444
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9445,,0,,secp256r1,none-named,0,ubuntu-26.10/nmap-cipher-list-9445
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9446,,0,,no group in output,no-tls-output,0,ubuntu-26.10/nmap-cipher-list-9446
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9447,,0,,no group in output,no-tls-output,0,ubuntu-26.10/nmap-cipher-list-9447
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9448,,0,,secp384r1,none-named,0,ubuntu-26.10/nmap-cipher-list-9448
+main,nmap,ubuntu-26.10,Nmap version 7.99 ( https://nmap.org ),cipher-list,9449,,0,,ecdh_x25519,none-named,0,ubuntu-26.10/nmap-cipher-list-9449
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9444,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.10/testssl-distro-batch-9444
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9441,,0,,KEMs offered                 None,explicit-negative,0,ubuntu-26.10/testssl-distro-batch-9441
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9442,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.10/testssl-distro-batch-9442
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9443,X25519MLKEM768,1,,KEMs offered                 X25519MLKEM768,named,0,ubuntu-26.10/testssl-distro-batch-9443
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9446,,0,,initial connection failed,incomplete,245,ubuntu-26.10/testssl-distro-batch-9446
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9447,,0,,initial connection failed,incomplete,245,ubuntu-26.10/testssl-distro-batch-9447
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9445,SecP256r1MLKEM768,1,,KEMs offered                 SecP256r1MLKEM768,named,0,ubuntu-26.10/testssl-distro-batch-9445
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9448,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024,named,0,ubuntu-26.10/testssl-distro-batch-9448
+main,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-batch,9449,MLKEM1024 MLKEM768,1,,KEMs offered                 MLKEM768 MLKEM1024,named,0,ubuntu-26.10/testssl-distro-batch-9449
+extra,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-off,9447,MLKEM1024,1,,KEMs offered                 MLKEM1024 / connection warning,named,0,ubuntu-26.10/testssl-distro-off-9447
+extra,testssl,ubuntu-26.10,3.2.4+dfsg-2,distro-off,9446,SecP384r1MLKEM1024,1,,KEMs offered                 SecP384r1MLKEM1024 / connection warning,named,0,ubuntu-26.10/testssl-distro-off-9446
