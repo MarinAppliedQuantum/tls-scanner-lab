@@ -1,0 +1,33 @@
+Ubuntu 26.04 (servers, and tools marked 26.04)
+  bash 5.3-2ubuntu1
+  libssl3t64 3.5.5-1ubuntu3.8
+  nginx 1.28.3-2ubuntu1.16
+  nmap 7.98+dfsg-1
+  openssl 3.5.5-1ubuntu3.8
+  sslscan 2.1.5-1build1
+  testssl.sh 3.2.2+dfsg-1
+Ubuntu 26.10 (tools marked 26.10)
+  bash 5.3-3ubuntu1
+  nmap 7.99+dfsg-1ubuntu2
+  openssl 4.0.3-1ubuntu1
+  testssl.sh 3.2.4+dfsg-2
+Ubuntu 24.04 (tools marked 24.04)
+  sslscan 2.1.2-0.1build2
+  nmap 7.94+git20230807.3be01efb1+dfsg-3build2
+  testssl.sh 3.2~rc3+dfsg-1
+PyPI (Python 3.13.18)
+  sslyze 6.3.1 with cryptography 46.0.7 nassl 5.4.0 
+  sslyze 7.0.0 with cryptography 50.0.2 nassl 7.0.0 
+  sslyze 7.0.1 with cryptography 51.0.1 nassl 7.0.0 
+  sslyze 7.1.0 with cryptography 51.0.1 nassl 7.0.0 
+npm (Node v22.24.0)
+  @quantakrypto/qprobe 0.12.0 with core 0.12.0
+  @quantakrypto/qprobe 0.13.0 with core 0.13.0
+GitHub release archives (SHA-256)
+  b0498467604c3f4eb7a1b3258ee9f37b709f7844d7edf338d40e85af40ede960  sslscan-2.2.3.tar.gz
+  93674469cfbfea7326e5236165b1824df5fbab32a9e0499f03edc10b36befff2  sslscan-2.2.4.tar.gz
+  d4a8761c4fb6c73daaa631e93294ce9b60cc68efcb6259be215429eea8362c31  sslscan-2.2.5.tar.gz
+  7beafef432baecf76ef76f2ae022b5ada4ea7fad54e02ae7d192db85b42a496f  testssl-3.2.2.tar.gz
+  98528f8a0ac07f1e226efaa8ead438247df8efcb8fee4e056a937ab82a305490  testssl-3.2.4.tar.gz
+  23bb53d50ae093b89631e9fff547c087f632bf35f7a3d7dc78dd4ffff56cd779  testssl-3.2.5.tar.gz
+OpenSSL copy in the official testssl.sh 3.2.5: OpenSSL 1.0.2-bad (1.0.2k-dev, March 28, 2025)

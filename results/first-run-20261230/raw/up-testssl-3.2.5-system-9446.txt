@@ -1,0 +1,9 @@
+
+ Warning: Target is not a server name: results may be completely wrong, at minimum trust may show false results.
+
+ Start 2026-12-30 15:30:08        -->> 127.0.0.1:9446 (127.0.0.1) <<--
+
+ A record via:           supplied IP "127.0.0.1"
+ rDNS (127.0.0.1):       --
+ Your OpenSSL cannot connect to 127.0.0.1:9446
+

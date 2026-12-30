@@ -1,0 +1,24 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:134064fc-8915-4f45-8e63-8aa5ec284fc9",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T15:34:12.387Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "qProbe",
+          "version": "qprobe 0.12.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "127.0.0.1:9447"
+    }
+  },
+  "components": []
+}
