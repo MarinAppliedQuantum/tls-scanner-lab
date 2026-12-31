@@ -1,0 +1,29 @@
+scanner,version,port,result,exit_code,started_utc,command,raw_file
+SSLyze,6.3.1,9461,scan failed,0,2026-12-31T00:24:01Z,venvs/s6.3.1/bin/python -m sslyze 127.0.0.1:9461,SSLyze-6.3.1-9461.txt
+SSLyze,7.0.0,9461,found,1,2026-12-31T00:24:02Z,venvs/s7.0.0/bin/python -m sslyze 127.0.0.1:9461,SSLyze-7.0.0-9461.txt
+SSLyze,7.0.1,9461,found,1,2026-12-31T00:24:03Z,venvs/s7.0.1/bin/python -m sslyze 127.0.0.1:9461,SSLyze-7.0.1-9461.txt
+SSLyze,7.1.0,9461,found,1,2026-12-31T00:24:04Z,venvs/s7.1.0/bin/python -m sslyze 127.0.0.1:9461,SSLyze-7.1.0-9461.txt
+SSLyze,6.3.1,9462,scan failed,0,2026-12-31T00:24:05Z,venvs/s6.3.1/bin/python -m sslyze 127.0.0.1:9462,SSLyze-6.3.1-9462.txt
+SSLyze,7.0.0,9462,scan failed,0,2026-12-31T00:24:05Z,venvs/s7.0.0/bin/python -m sslyze 127.0.0.1:9462,SSLyze-7.0.0-9462.txt
+SSLyze,7.0.1,9462,scan failed,0,2026-12-31T00:24:05Z,venvs/s7.0.1/bin/python -m sslyze 127.0.0.1:9462,SSLyze-7.0.1-9462.txt
+SSLyze,7.1.0,9462,found,1,2026-12-31T00:24:06Z,venvs/s7.1.0/bin/python -m sslyze 127.0.0.1:9462,SSLyze-7.1.0-9462.txt
+sslscan,2.1.2,9462,TLS 1.3 disabled,0,2026-12-31T00:24:06Z,sslscan --no-colour 127.0.0.1:9462,sslscan-2.1.2-9462.txt
+sslscan,2.1.5,9462,TLS 1.3 disabled,0,2026-12-31T00:24:06Z,sslscan --no-colour 127.0.0.1:9462,sslscan-2.1.5-9462.txt
+sslscan,2.2.3,9462,TLS 1.3 disabled,0,2026-12-31T00:24:06Z,/opt/upstream/sslscan-2.2.3/sslscan --no-colour 127.0.0.1:9462,sslscan-2.2.3-9462.txt
+sslscan,2.2.4,9462,TLS 1.3 disabled,0,2026-12-31T00:24:06Z,/opt/upstream/sslscan-2.2.4/sslscan --no-colour 127.0.0.1:9462,sslscan-2.2.4-9462.txt
+sslscan,2.2.5,9462,found,0,2026-12-31T00:24:06Z,/opt/upstream/sslscan-2.2.5/sslscan --no-colour 127.0.0.1:9462,sslscan-2.2.5-9462.txt
+testssl.sh,3.2 rc3,9462,scan failed,245,2026-12-31T00:24:55Z,testssl --quiet --color 0 --warnings batch --ip one -p -f 127.0.0.1:9462,testssl.sh-3.2rc3-9462.txt
+testssl.sh,3.2.2,9462,scan failed,245,2026-12-31T00:25:00Z,testssl --quiet --color 0 --warnings batch --ip one -p -f 127.0.0.1:9462,testssl.sh-3.2.2-9462.txt
+testssl.sh,3.2.4,9462,scan failed,245,2026-12-31T00:25:06Z,testssl --quiet --color 0 --warnings batch --ip one -p -f 127.0.0.1:9462,testssl.sh-3.2.4-9462.txt
+testssl.sh,3.2.5,9462,found,0,2026-12-31T00:25:13Z,/opt/upstream/testssl.sh-3.2.5/testssl.sh --quiet --color 0 --warnings batch --ip one -p -f 127.0.0.1:9462,testssl.sh-3.2.5-9462.txt
+Nmap,7.94,9462,no TLS output,0,2026-12-31T00:24:21Z,nmap -sT -Pn -n --script ssl-enum-ciphers -p 9462 127.0.0.1,Nmap-7.94-9462.txt
+Nmap,7.98,9462,no TLS output,0,2026-12-31T00:24:21Z,nmap -sT -Pn -n --script ssl-enum-ciphers -p 9462 127.0.0.1,Nmap-7.98-9462.txt
+Nmap,7.99,9462,no TLS output,0,2026-12-31T00:24:21Z,nmap -sT -Pn -n --script ssl-enum-ciphers -p 9462 127.0.0.1,Nmap-7.99-9462.txt
+qProbe,0.12.0,9462,"connection failed, score 100",0,2026-12-31T00:24:21Z,npm/q0.12.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9462,qProbe-0.12.0-9462.txt
+qProbe,0.13.0,9462,"connection failed, score None",2,2026-12-31T00:24:22Z,npm/q0.13.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9462,qProbe-0.13.0-9462.txt
+qProbe,0.12.0,9463,"hybrid check failed, score 92",1,2026-12-31T00:24:22Z,npm/q0.12.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9463,qProbe-0.12.0-9463.txt
+qProbe,0.12.0,9464,"hybrid check failed, score 100",0,2026-12-31T00:24:22Z,npm/q0.12.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9464,qProbe-0.12.0-9464.txt
+qProbe,0.13.0,9463,"hybrid check failed, score 92",1,2026-12-31T00:24:22Z,npm/q0.13.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9463,qProbe-0.13.0-9463.txt
+qProbe,0.13.0,9464,"hybrid check failed, score 100",0,2026-12-31T00:24:22Z,npm/q0.13.0/node_modules/.bin/qprobe --i-own-this --tls --json 127.0.0.1:9464,qProbe-0.13.0-9464.txt
+SSLyze,7.1.0,9461,found,0,,venvs/s7.1.0/bin/python -m sslyze --certinfo_ca_file ca.pem 127.0.0.1:9461,SSLyze-7.1.0-9461-with-ca-file.txt
+SSLyze,7.1.0,9461,found,0,,venvs/s7.1.0/bin/python -m sslyze --supported_groups 127.0.0.1:9461,SSLyze-7.1.0-9461-groups-only.txt

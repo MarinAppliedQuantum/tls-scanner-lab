@@ -2,7 +2,7 @@
 
 Which versions of common TLS scanners find post-quantum key exchange?
 
-In this test by [Cryptosec.com](https://cryptosec.com/), the new home of Applied Quantum's PQC team, 16 versions of SSLyze, sslscan, testssl.sh and Nmap scanned nine web servers with known settings. Eight of the servers support ML-KEM, the NIST standard for post-quantum key exchange. Only SSLyze 7.1.0 and sslscan 2.2.5 found it on all eight. testssl.sh 3.2.5 found it on seven in an automated scan and on all eight with the option `--warnings off`.
+In this test by [Cryptosec.com](https://cryptosec.com/), the new home of Applied Quantum's PQC team, 16 versions of SSLyze, sslscan, testssl.sh and Nmap scanned nine web servers with known settings. Eight of the servers support ML-KEM, the NIST standard for post-quantum key exchange. Only SSLyze 7.1.0 and sslscan 2.2.5 found it on all eight. testssl.sh 3.2.5 found it on seven with `--warnings batch`, the setting it uses for lists of servers, and on all eight with `--warnings off`.
 
 The article about this test is on [PostQuantum.com](https://postquantum.com/security-pqc/tls-scanners-miss-post-quantum/).
 
@@ -34,7 +34,7 @@ The servers ran on the test machines themselves. Nothing on the internet was sca
 - **found:** the report names a post-quantum method that the server supports.
 - **no mention:** the scan was completed, but the report says nothing about post-quantum methods.
 - **says none:** the report says that the scanner looked for post-quantum methods and found none.
-- **names ...:** Nmap names only the method that it and the server agreed on for one connection.
+- **names ...:** Nmap tests one cipher suite after the other and names the method used in each connection. It doesn't check which other methods the server accepts.
 - **scan failed:** the scanner couldn't connect and ended without a result. In the CSV files, this is called "gave up."
 - **TLS 1.3 disabled:** what sslscan reports, although these servers accept TLS 1.3.
 - **no TLS output:** Nmap lists the open port and prints nothing about TLS.

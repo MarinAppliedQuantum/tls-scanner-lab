@@ -1,0 +1,7 @@
+
+ Start 2026-12-31 00:25:06        -->> 127.0.0.1:9462 (127.0.0.1) <<--
+
+ A record via:           supplied IP "127.0.0.1"
+ rDNS (127.0.0.1):       --
+ Your OpenSSL cannot connect to 127.0.0.1:9462
+

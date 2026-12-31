@@ -1,0 +1,28 @@
+
+ CHECKING CONNECTIVITY TO SERVER(S)
+ ----------------------------------
+
+   127.0.0.1:9461            => 127.0.0.1 
+
+
+ SCAN RESULTS FOR 127.0.0.1:9461 - 127.0.0.1
+ -------------------------------------------
+
+ * Supported Groups:
+       Post-Quantum Key Exchange:         OK - Server supports at least one Post-Quantum/hybrid key exchange group. Connections that use such groups are protected against 'harvest now, decrypt later' attacks.
+       Supported Post-Quantum groups:     X25519MLKEM768
+       Rejected Post-Quantum groups:      MLKEM1024, MLKEM512, MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024, curveSM2MLKEM768
+
+       Elliptic Curve Key Exchange:       OK - Not supported, but the server supports Post-Quantum/hybrid key exchange instead.
+
+       Supported Finite Field DH groups:  None
+       Rejected Finite Field DH groups:   ffdhe2048, ffdhe3072, ffdhe4096, ffdhe6144, ffdhe8192
+
+ SCANS COMPLETED IN 0.222799 S
+ -----------------------------
+
+ COMPLIANCE AGAINST TLS CONFIGURATION
+ ------------------------------------
+
+    Disabled; use --tls_config={intermediate, modern} or --custom_tls_config=path/to/profile.json.
+

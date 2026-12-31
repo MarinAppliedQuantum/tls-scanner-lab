@@ -1,0 +1,9 @@
+
+
+ Start 2026-12-31 01:24:55                -->> 127.0.0.1:9462 (127.0.0.1) <<--
+
+ A record via:           supplied IP "127.0.0.1"
+ rDNS (127.0.0.1):       --
+
+ 127.0.0.1:9462 doesn't seem to be a TLS/SSL enabled server
+
